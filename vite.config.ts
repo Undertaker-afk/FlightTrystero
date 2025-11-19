@@ -25,6 +25,8 @@ export default defineConfig({
     outDir: path.resolve(__dirname, "dist/public"),
     emptyOutDir: true,
   },
+  // Set base path for GitHub Pages deployment
+  base: process.env.NODE_ENV === "production" ? "/FlightTrystero/" : "/",
   // Add support for large models and audio files
   assetsInclude: ["**/*.gltf", "**/*.glb", "**/*.mp3", "**/*.ogg", "**/*.wav"],
 });
